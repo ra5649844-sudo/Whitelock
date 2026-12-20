@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhiteLock — Windows Input & System Optimizer | whitelock.shop</title>
+  <meta name="description" content="WhiteLock — Precision Windows mouse calibration, 1ms system timer optimization, USB polling rate diagnostics, and cloud-synced sensitivity profiles." />
+  <link rel="canonical" href="https://whitelock.shop/" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" type="image/webp" href="assets/logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=34" />
+</head>
+<body>
+  <!-- Animated Professional Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-spotlight"></div>
+    <canvas id="bg-particles" class="bg-particles"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- New Year Top Ribbon -->
+  <div class="ny-banner" role="region" aria-label="New Year Announcement">
+    <div class="container ny-banner-inner">
+      <span class="ny-sparkle" aria-hidden="true">❄</span>
+      <span><strong>New Year 2027 Edition</strong> · Instant Access Suite</span>
+      <span class="ny-sparkle ny-gold" aria-hidden="true">✦</span>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="logo-santa-wrap">
+          <img src="assets/logo.webp" alt="WhiteLock" class="brand-logo" />
+        </span>
+        <span class="brand-text">White<strong>Lock</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Suite</a>
+        <a href="#pricing">Plans</a>
+        <a href="#portal">Client Portal</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#portal" class="btn btn-primary btn-sm">Client Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill ny-pill">
+            <span class="dot"></span>
+            Christmas & New Year 2027 · Windows 10 & 11 Optimizer
+          </div>
+          <h1>Peak Precision.<br /><span class="gradient-text">Zero Input Latency.</span></h1>
+          <p class="hero-sub">
+            Precision Windows mouse calibration, 1ms system timer tuning, live USB polling-rate diagnostics,
+            and cloud-synced sensitivity profiles — engineered for ultra-consistent desktop responsiveness.
+          </p>
+          <div class="hero-cta">
+            <a href="#portal" class="btn btn-primary">Access Client Portal</a>
+            <a href="#pricing" class="btn btn-ghost">View Plans</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>1ms Timer</strong>
+              <span>High-Resolution Timer</span>
+            </div>
+            <div class="stat">
+              <strong>1:1 Raw Input</strong>
+              <span>Zero Curve Drift</span>
+            </div>
+            <div class="stat">
+              <strong>Live USB Hz</strong>
+              <span>Polling Diagnostics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Login Card (Direct Unlock) -->
+        <div id="portal" class="auth-card glass">
+          <div class="auth-header">
+            <div class="portal-brand">
+              <img src="assets/logo.webp" alt="WhiteLock" class="portal-logo" />
+              <div>
+                <h2>Client Portal</h2>
+                <p>Instant access to your WhiteLock workspace</p>
+              </div>
+            </div>
+            <span class="status-tag">ONLINE</span>
+          </div>
+
+          <!-- Direct Sign In Trigger -->
+          <div id="unlock-area" style="margin-top: 20px;">
+            <p style="margin-bottom: 15px; color: #aaa; text-align: center;">Click below to access the full control panel directly.</p>
+            <button id="login-submit" type="button" class="btn btn-primary btn-block" onclick="unlockDashboard()">Sign In</button>
+          </div>
+
+          <!-- Authenticated Client Dashboard -->
+          <div id="client-dashboard" class="dashboard hidden">
+            <div class="dash-badge">ACTIVE SUBSCRIPTION</div>
+            <div class="dash-row"><span>Status</span><strong>Unlocked</strong></div>
+            <div class="dash-row"><span>Plan</span><strong id="d-sub">Premium Edition</strong></div>
+            <div class="dash-actions">
+              <a id="d-download" href="#" class="btn btn-primary btn-block">Download WhiteLock</a>
+              <button id="d-logout" type="button" class="btn btn-ghost btn-block" onclick="lockDashboard()">Lock Portal</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">AI-POWERED SENSITIVITY ARCHITECTURE</span>
+          <h2>Built for Consistency & Low Latency</h2>
+          <p>WhiteLock is a 100% clean AI-assisted sensitivity & system optimizer — engineered purely to refine mouse feel, stabilize frame pacing, and deliver a smoother, more enjoyable gameplay experience.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card glass">
+            <h3>AI Mouse & Sensitivity Lab</h3>
+            <p>AI-assisted X/Y axis scaling, DPI-to-Windows cursor ratios, and adaptive 1:1 raw input curves for effortless precision and comfort.</p>
+          </article>
+          <article class="feature-card glass">
+            <h3>1ms System & RAM Optimizer</h3>
+            <p>Stabilize frame pacing with Windows high-resolution timer tuning, background service trimming, and standby memory cleanup.</p>
+          </article>
+          <article class="feature-card glass">
+            <h3>USB Polling Rate Diagnostics</h3>
+            <p>Real-time Hz telemetry and micro-jitter analyzer to verify 1000Hz–8000Hz mouse and USB controller stability.</p>
+          </article>
+          <article class="feature-card glass">
+            <h3>Cloud Profile Sync</h3>
+            <p>Save, restore, and switch between custom sensitivity and system optimization presets anytime via your encrypted account.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">SUBSCRIPTION PLANS</span>
+          <h2>Premium Edition</h2>
+          <p>Choose your <strong>Premium</strong> plan and pay securely via Visa / Mastercard or Crypto.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-copy">© 2026 <strong>whitelock.shop</strong> — WhiteLock</span>
+    </div>
+  </footer>
+
+  <script>
+    function unlockDashboard() {
+      document.getElementById('unlock-area').classList.add('hidden');
+      document.getElementById('client-dashboard').classList.remove('hidden');
+    }
+
+    function lockDashboard() {
+      document.getElementById('unlock-area').classList.remove('hidden');
+      document.getElementById('client-dashboard').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
